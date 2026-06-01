@@ -72,9 +72,6 @@ print(f"当前使用设备: {device}")
 os.makedirs(FIG_DIR, exist_ok=True)
 os.makedirs(RES_DIR, exist_ok=True)
 
-# =========================================================
-# 2. 加载数据
-# =========================================================
 
 X_train = np.load("npy_data/X_train.npy")
 y_train = np.load("npy_data/y_train.npy")
